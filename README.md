@@ -2,19 +2,25 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=190&section=header&text=Samia%20Ait%20Rami&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=D%C3%A9veloppeuse%20Full-Stack%20%26%20Data%2FIA&descSize=18&descAlignY=58" width="100%"/>
 </p>
 
+<h2 align="center">
+  Bonjour, je suis Samia
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Light%20Skin%20Tone.png" width="38"/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Technologist%20Light%20Skin%20Tone.png" width="38"/>
+</h2>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2A5298&center=true&vCenter=true&width=620&lines=D%C3%A9veloppeuse+Full-Stack+%26+Data%2FIA;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Laravel+%C2%B7+Flutter;Passionn%C3%A9e+par+l'IA+et+la+vision+par+ordinateur;Bas%C3%A9e+%C3%A0+La%C3%A2youne%2C+Maroc" alt="Texte anime"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2A5298&center=true&vCenter=true&width=620&lines=D%C3%A9veloppeuse+Full-Stack+%26+Data%2FIA;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Laravel+%C2%B7+Flutter;Passionn%C3%A9e+par+l'IA+et+la+vision+par+ordinateur;Bas%C3%A9e+%C3%A0+La%C3%A2youne%2C+Maroc" alt="Développeuse Full-Stack & Data/IA"/>
 </p>
 
 <p align="center">
   <a href="https://my-port-folio1-samia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Voir%20mon%20site-2A5298?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/samia-rami-a6b5292b9"><img src="https://img.shields.io/badge/LinkedIn-Samia%20Ait%20Rami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/samia-ait-rami/"><img src="https://img.shields.io/badge/LinkedIn-Samia%20Ait%20Rami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:samiarami435@gmail.com"><img src="https://img.shields.io/badge/Email-samiarami435%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🙋‍♀️ À propos de moi
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="30"/> À propos de moi
 
 - 🎓 **Bachelor (Bac+3)** en Ingénierie Informatique — Intelligence Artificielle et Sciences des Données (EST Essaouira)
 - 🎓 **BTS** Développement des Systèmes d'Information — mention Très Bien
@@ -24,34 +30,15 @@
 
 ---
 
-### 🛠️ Compétences
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="30"/> Compétences
 
-**Langages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,php,java,dart,html,css&perline=8"/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,laravel,nodejs,flutter,bootstrap,tailwind&perline=9"/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,firebase,git,github,linux,vercel,vscode&perline=7"/>
 </p>
 
-**Web & Mobile**
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-</p>
-
-**Data & IA**
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
@@ -59,19 +46,9 @@
   <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white"/>
 </p>
 
-**Bases de données & Outils**
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-</p>
-
 ---
 
-### 🚀 Projets à la une
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30"/> Projets à la une
 
 | Projet | Description | Technologies |
 |---|---|---|
@@ -85,19 +62,19 @@
 
 ---
 
-### 📊 Statistiques GitHub
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30"/> Mon activité en 3D
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SAMIAAITRAMI22&show_icons=true&hide_border=true&locale=fr"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAMIAAITRAMI22&layout=compact&hide_border=true&locale=fr"/>
+  <img src="https://raw.githubusercontent.com/SAMIAAITRAMI22/SAMIAAITRAMI22/main/profile-3d-contrib/profile-night-rainbow.svg" alt="Contributions en 3D" width="100%"/>
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SAMIAAITRAMI22&hide_border=true&locale=fr" alt="Serie de contributions"/>
+  <img src="https://streak-stats.demolab.com?user=SAMIAAITRAMI22&hide_border=true&locale=fr" alt="Série de contributions"/>
 </p>
 
 ---
 
-### 🐍 Mes contributions
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="30"/> Le serpent de mes contributions
 
 <p align="center">
   <picture>
@@ -108,10 +85,10 @@
 
 ---
 
-<p align="center">💬 N'hésitez pas à me contacter pour échanger sur un projet ou une opportunité !</p>
-
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3d56,100:2e8b9a&height=110&section=footer"/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="26"/>
+  N'hésitez pas à me contacter pour échanger sur un projet ou une opportunité !
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="26"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=110&section=footer" width="100%"/>
