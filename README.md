@@ -1,8 +1,14 @@
-<h1 align="center">Bonjour, je suis Samia Ait Rami 👋</h1>
-<h3 align="center">Développeuse Full-Stack & Data / IA — Laâyoune, Maroc 🇲🇦</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=190&section=header&text=Samia%20Ait%20Rami&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=D%C3%A9veloppeuse%20Full-Stack%20%26%20Data%2FIA&descSize=18&descAlignY=58" width="100%"/>
+</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/samia-ait-rami"><img src="https://img.shields.io/badge/LinkedIn-Samia%20Ait%20Rami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2A5298&center=true&vCenter=true&width=620&lines=D%C3%A9veloppeuse+Full-Stack+%26+Data%2FIA;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Laravel+%C2%B7+Flutter;Passionn%C3%A9e+par+l'IA+et+la+vision+par+ordinateur;Bas%C3%A9e+%C3%A0+La%C3%A2youne%2C+Maroc" alt="Texte anime"/>
+</p>
+
+<p align="center">
+  <a href="https://my-port-folio1-samia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Voir%20mon%20site-2A5298?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/samia-rami-a6b5292b9"><img src="https://img.shields.io/badge/LinkedIn-Samia%20Ait%20Rami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:samiarami435@gmail.com"><img src="https://img.shields.io/badge/Email-samiarami435%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
@@ -82,10 +88,30 @@
 ### 📊 Statistiques GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SAMIAAITRAMI22&show_icons=true&theme=default&hide_border=true&locale=fr"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SAMIAAITRAMI22&show_icons=true&hide_border=true&locale=fr"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAMIAAITRAMI22&layout=compact&hide_border=true&locale=fr"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SAMIAAITRAMI22&hide_border=true&locale=fr" alt="Serie de contributions"/>
+</p>
+
+---
+
+### 🐍 Mes contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SAMIAAITRAMI22/SAMIAAITRAMI22/output/github-snake-dark.svg"/>
+    <img alt="Serpent des contributions" src="https://raw.githubusercontent.com/SAMIAAITRAMI22/SAMIAAITRAMI22/output/github-snake.svg"/>
+  </picture>
 </p>
 
 ---
 
 <p align="center">💬 N'hésitez pas à me contacter pour échanger sur un projet ou une opportunité !</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3d56,100:2e8b9a&height=110&section=footer"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=110&section=footer" width="100%"/>
